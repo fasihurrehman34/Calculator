@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="cal">
+
+        <div class="main">
+            <div class="title">Calculator</div>
+            <div class="display" id="display">
+                0
+            </div>
+            <div class="button">
+                <div class="row">
+                    <button onclick="clearDisplay()" class="red">C</button>
+                    <button onclick="plusMinus()">+/-</button>
+                    <button onclick="percent()">%</button>
+                    <button onclick="operator('/')" class="colour">÷</button>
+                </div>
+                <div class="row">
+                    <button onclick="inputNumber('7')">7</button>
+                    <button onclick="inputNumber('8')">8</button>
+                    <button onclick="inputNumber('9')">9</button>
+                    <button onclick="operator('*')" class="colour">x</button>
+                </div>
+                <div class="row">
+                    <button onclick="inputNumber('4')">4</button>
+                    <button onclick="inputNumber('5')">5</button>
+                    <button onclick="inputNumber('6')">6</button>
+                    <button onclick="operator('-')" class="colour">-</button>
+                </div>
+                <div class="row">
+                    <button onclick="inputNumber('1')">1</button>
+                    <button onclick="inputNumber('2')">2</button>
+                    <button onclick="inputNumber('3')">3</button>
+                    <button onclick="operator('+')" class="colour">+</button>
+                </div>
+                <div class="row">
+                    <button onclick="inputNumber('0')">0</button>
+                    <button onclick="operator('.')">.</button>
+                    <button onclick="equal()" class="equal">=</button>                            
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="app.js"></script>
+
+</html>
